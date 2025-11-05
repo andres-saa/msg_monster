@@ -1,0 +1,24 @@
+{
+  "project": "salchimonster_mensageria",
+  "domain": "mensajeria.salchimonster.com",
+  "email": "andrew19f@gmail.com",
+  "staging": false,
+  "use_pg": true,
+  "use_mongo": false,
+  "use_redis": true,
+  "backs": [
+    "files",
+    "message",
+    "socket"
+  ],
+  "fronts": [
+    {
+      "name": "main",
+      "kind": "vue"
+    },
+    {
+      "name": "message",
+      "kind": "vue"
+    }
+  ]
+}
